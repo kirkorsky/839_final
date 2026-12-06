@@ -5,3 +5,4 @@ from .droid_put_everything_in_box import DroidPutEverythingInBoxEnv
 __all__ = [
     "DroidPutEverythingInBoxEnv",
 ]
+from .molmospaces_tasks import DroidEggInPanEnv, DroidAppleBreadInCanEnv
